@@ -1,0 +1,10 @@
+t = (1,2,3,4,5)
+print(t)
+print(type(t))
+print(t[0])
+print(t.count(2))
+print(t.index(4))
+
+t1 = (1, ["ram", "sita"], 3,4)
+print(t1)
+print(len(t1))
